@@ -3,10 +3,11 @@ import {
   SiTypescript, SiJavascript, SiPython, SiSwift, SiC, SiCplusplus, SiHtml5, SiCss3, SiHaskell,
   SiReact, SiNextdotjs, SiNodedotjs, SiExpress, SiFastapi, SiTailwindcss, SiJest, SiAppium,
   SiPostgresql, SiMysql, SiMongodb, SiFirebase, SiDocker, SiJenkins, SiGithub, SiPostman, SiFigma, SiJira,
+  SiDrizzle, SiVercel, SiSupabase, SiStripe, SiClerk, SiCaddy, SiAnthropic,
 } from "react-icons/si";
 import { FaJava, FaAws } from "react-icons/fa";
 import { TbSql } from "react-icons/tb";
-import { VscVscode } from "react-icons/vsc";
+import { VscServerProcess, VscVscode } from "react-icons/vsc";
 
 /** Display order of the groups in the Stack section. */
 export const skillGroups: SkillGroup[] = ["Languages", "Frameworks & libraries", "Data", "Cloud, DevOps & tools"];
@@ -39,15 +40,23 @@ export const skills: Skill[] = [
   { name: "SpriteKit", group: "Frameworks & libraries", icon: SiSwift },
   { name: "Jest", group: "Frameworks & libraries", icon: SiJest },
   { name: "Appium", group: "Frameworks & libraries", icon: SiAppium },
+  { name: "Drizzle ORM", group: "Frameworks & libraries", icon: SiDrizzle, aliases: ["Drizzle"] },
+  { name: "Vercel AI SDK", group: "Frameworks & libraries", icon: SiVercel, aliases: ["AI SDK"] },
+  { name: "Inngest", group: "Frameworks & libraries", icon: VscServerProcess },
 
   { name: "PostgreSQL", group: "Data", icon: SiPostgresql, aliases: ["Postgres"] },
   { name: "MySQL", group: "Data", icon: SiMysql },
   { name: "MongoDB", group: "Data", icon: SiMongodb },
   { name: "Firebase", group: "Data", icon: SiFirebase },
+  { name: "Supabase", group: "Data", icon: SiSupabase },
 
   { name: "AWS", group: "Cloud, DevOps & tools", icon: FaAws },
   { name: "Docker", group: "Cloud, DevOps & tools", icon: SiDocker },
   { name: "Jenkins", group: "Cloud, DevOps & tools", icon: SiJenkins },
+  { name: "Caddy", group: "Cloud, DevOps & tools", icon: SiCaddy },
+  { name: "Claude API", group: "Cloud, DevOps & tools", icon: SiAnthropic, aliases: ["Claude"] },
+  { name: "Clerk", group: "Cloud, DevOps & tools", icon: SiClerk },
+  { name: "Stripe", group: "Cloud, DevOps & tools", icon: SiStripe },
   { name: "GitHub", group: "Cloud, DevOps & tools", icon: SiGithub },
   { name: "Postman", group: "Cloud, DevOps & tools", icon: SiPostman },
   { name: "Figma", group: "Cloud, DevOps & tools", icon: SiFigma },

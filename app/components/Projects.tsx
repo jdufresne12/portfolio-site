@@ -26,7 +26,7 @@ function Links({ project }: { project: Project }) {
 
 function Featured({ project, flip }: { project: Project; flip: boolean }) {
   return (
-    <article className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
+    <article className="grid items-start gap-8 md:grid-cols-2 md:gap-14">
       <a
         href={`#project/${project.slug}`}
         className={`group relative block overflow-hidden rounded-lg border border-line bg-raised ${flip ? "md:order-2" : ""}`}
